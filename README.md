@@ -1,7 +1,5 @@
 # About me
 
-**ArtificerSkills/ArtificerSkills** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
 - 🔭 I’m currently working on running my WoW guild and documenting my current network setup before moving and rebuilding a fresh home lab.
 - 🌱 I’m currently learning how to properly document and plan networking projects using GitHub.
 - 👯 I’m looking to collaborate on home lab and networking setups, and learn from others along the way.
